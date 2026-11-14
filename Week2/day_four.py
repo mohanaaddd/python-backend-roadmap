@@ -150,12 +150,44 @@
 
 # mo1("Hello")
 
-import termcolor
-import pyfiglet
+# import termcolor
+# import pyfiglet
 
 # print(dir(pyfiglet))
 
 # print(pyfiglet.figlet_format("MOHANAD"))
 # print(termcolor.colored("Mohanad", color="red"))
 
-print(termcolor.colored((pyfiglet.figlet_format("MOHANAD")), color="red"))
+
+## CODE
+import termcolor
+import pyfiglet
+from random import randint
+from utils import safe_int_input, ask_yes_no
+
+print(termcolor.colored((pyfiglet.figlet_format("NUMBER GUESSER")), color="red"))
+
+while True:
+    secret_num = randint(1, 100)
+    guessed_num = 0
+    rounds_count = 1
+
+    while guessed_num != secret_num:
+        guessed_num = safe_int_input("Guess the number (1-100): ", 1, 100)
+
+        if guessed_num > secret_num:
+            print("Lower")
+            rounds_count += 1
+        elif guessed_num < secret_num:
+            print("Higher")
+            rounds_count += 1
+
+    print(f"Correct! You got it in {rounds_count} attempts.")
+    playAgainCheckerResult = ask_yes_no("Play again? (y/n):")
+    if not playAgainCheckerResult:
+        print(
+            termcolor.colored(
+                (pyfiglet.figlet_format("Thanks For Playing!")), color="blue"
+            )
+        )
+        break
