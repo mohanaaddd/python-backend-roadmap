@@ -93,3 +93,69 @@
 
 
 # funciton_one_one()
+
+
+# Import and Modules
+
+# import random
+
+# print(f"print random float number {random.random()}")
+
+# see all functions
+
+# import random
+
+# print(dir(random))
+
+# import multiple modules
+
+
+# from random import randint, random
+
+# print(f"print random int number {randint(1,10)}")
+# print(f"print random float number {random()}")
+
+
+# know the paths python looks in for modules
+# import sys
+
+# sys.path.append(r"D:\Games")
+
+# print(sys.path)
+
+# Creating personal imports
+
+# create another file and naming it mohanad
+
+# import mohanad
+
+# mohanad.sayHello("Mohanad")
+# mohanad.sayHowAreYou("Mohanad")
+
+# from mohanad import sayHowAreYou, sayHello
+
+# sayHello("mohanad")
+# sayHowAreYou("mohanad")
+
+# ESM MOSTA3AR
+# import mohanad as honda
+
+# honda.sayHowAreYou("MOhanad")
+
+# from mohanad import sayHowAreYou as how
+
+# how("mohanad")
+
+# from mohanad import sayHello as mo1, sayHowAreYou as mo2
+
+# mo1("Hello")
+
+import termcolor
+import pyfiglet
+
+# print(dir(pyfiglet))
+
+# print(pyfiglet.figlet_format("MOHANAD"))
+# print(termcolor.colored("Mohanad", color="red"))
+
+print(termcolor.colored((pyfiglet.figlet_format("MOHANAD")), color="red"))
