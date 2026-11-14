@@ -160,34 +160,93 @@
 
 
 ## CODE
-import termcolor
-import pyfiglet
-from random import randint
-from utils import safe_int_input, ask_yes_no
+# import termcolor
+# import pyfiglet
+# from random import randint
+# from utils import safe_int_input, ask_yes_no
 
-print(termcolor.colored((pyfiglet.figlet_format("NUMBER GUESSER")), color="red"))
+# print(termcolor.colored((pyfiglet.figlet_format("NUMBER GUESSER")), color="red"))
 
-while True:
-    secret_num = randint(1, 100)
-    guessed_num = 0
-    rounds_count = 1
+# while True:
+#     secret_num = randint(1, 100)
+#     guessed_num = 0
+#     rounds_count = 1
 
-    while guessed_num != secret_num:
-        guessed_num = safe_int_input("Guess the number (1-100): ", 1, 100)
+#     while guessed_num != secret_num:
+#         guessed_num = safe_int_input("Guess the number (1-100): ", 1, 100)
 
-        if guessed_num > secret_num:
-            print("Lower")
-            rounds_count += 1
-        elif guessed_num < secret_num:
-            print("Higher")
-            rounds_count += 1
+#         if guessed_num > secret_num:
+#             print("Lower")
+#             rounds_count += 1
+#         elif guessed_num < secret_num:
+#             print("Higher")
+#             rounds_count += 1
 
-    print(f"Correct! You got it in {rounds_count} attempts.")
-    playAgainCheckerResult = ask_yes_no("Play again? (y/n):")
-    if not playAgainCheckerResult:
-        print(
-            termcolor.colored(
-                (pyfiglet.figlet_format("Thanks For Playing!")), color="blue"
-            )
-        )
-        break
+#     print(f"Correct! You got it in {rounds_count} attempts.")
+#     playAgainCheckerResult = ask_yes_no("Play again? (y/n):")
+#     if not playAgainCheckerResult:
+#         print(
+#             termcolor.colored(
+#                 (pyfiglet.figlet_format("Thanks For Playing!")), color="blue"
+#             )
+#         )
+#         break
+
+
+# def safe_int_input(prompt):
+#     while True:
+#         try:
+#             number = int(input(prompt))
+
+#         except ValueError:
+#             print("Invalid Input")
+
+#         else:
+#             print("Integer Confirmed")
+#             return number
+#             break
+
+
+# safe_int_input("Enter An Integer : ")
+
+
+# def safe_divide(number1, number2):
+#     try:
+#         result = number1 / number2
+#     except ZeroDivisionError:
+#         print("Cannot divide by zero")
+#         return None
+
+#     else:
+#         return result
+
+
+# print(safe_divide(10, 1))
+
+
+# def read_file_or_default(filename, default):
+#     try:
+#         with open(filename, "r") as f:
+#             return f.read()
+#     except FileNotFoundError:
+#         return default
+
+
+# print(read_file_or_default("Week2/notes.txt", "Empty"))
+
+
+# def age_validator(age):
+#     try:
+#         if isinstance(age, int):
+#             if 0 <= age <= 120:
+#                 return True
+#             else:
+#                 return False
+#         else:
+#             return False
+
+#     except:
+#         return False
+
+
+# print(age_validator(12))
