@@ -250,3 +250,42 @@
 
 
 # print(age_validator(12))
+
+
+# Email Form Checker
+
+# def email_shape_check(email):
+#     email = str(email)
+#     if email.find("@") != -1:
+#         if email.count("@") == 1:
+#             if email.index("@") != 0:
+#                 if email[email.index("@") : :].find(".") != -1:
+#                     return True
+#                 else:
+
+#                     return False
+#             return False
+#         return False
+#     else:
+#         return False
+
+
+# print(email_shape_check("a.b@mail.com"))
+
+
+# Retry Loop With 3 Tries
+
+
+def retry_loop():
+    for attempt in range(3):
+        try:
+            saved_num = int(input("... : "))
+            return saved_num
+
+        except ValueError:
+            print("Invalid Input Type")
+
+    return None
+
+
+print(retry_loop())
