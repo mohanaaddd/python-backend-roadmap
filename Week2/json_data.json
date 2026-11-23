@@ -1,0 +1,12 @@
+{
+  "students": [
+    {
+      "name": "Mohanad",
+      "age": "21"
+    },
+    {
+      "name": "Ahmed",
+      "age": 22
+    }
+  ]
+}
