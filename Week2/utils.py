@@ -23,3 +23,11 @@ def ask_yes_no(prompt):
             return False
         else:
             print("Invalid Input")
+
+
+def ask_non_empty(prompt):
+    while True:
+        text = input(prompt).strip()
+        if text:
+            return text
+        print("This cannot be empty")
